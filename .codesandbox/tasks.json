@@ -1,0 +1,21 @@
+{
+  "$schema": "https://codesandbox.io/schemas/tasks.json",
+  "setupTasks": [
+    { "name": "Instalar web", "command": "cd web && npm install" },
+    { "name": "Instalar movil", "command": "cd movil && npm install" }
+  ],
+  "tasks": {
+    "web": {
+      "name": "Web (Angular)",
+      "command": "cd web && npm run start:sandbox",
+      "runAtStart": true,
+      "preview": { "port": 4200 }
+    },
+    "movil": {
+      "name": "Movil (Expo web)",
+      "command": "cd movil && npx expo start --web --port 8081",
+      "runAtStart": true,
+      "preview": { "port": 8081 }
+    }
+  }
+}

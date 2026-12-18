@@ -1,0 +1,4 @@
+# CodeSandbox instala con pnpm: hay que permitir los scripts de estos dos paquetes de Firebase
+allowBuilds:
+  '@firebase/util': true
+  protobufjs: true

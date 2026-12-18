@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "768487273792",
+    "project_id": "basket-front-p4",
+    "storage_bucket": "basket-front-p4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768487273792:android:07168504ee88e4e078b6a5",
+        "android_client_info": {
+          "package_name": "com.equipobasket.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj94VEkHfzPHmTQJoKL3IPjAHgBzbDKpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
